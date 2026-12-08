@@ -5,7 +5,7 @@ Temporal Evidence Selection (TES) selects query-relevant frames across temporal 
 ## Installation
 
 ```bash
-git clone https://github.com/shaojiajun666/TES.git
+git clone https://github.com/sjjskky/TES.git
 cd TES
 conda create -n tes python=3.10 -y
 conda activate tes
