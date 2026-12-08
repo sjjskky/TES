@@ -1,0 +1,587 @@
+[
+    {
+        "video": "test_subSummary_19.mp4",
+        "duration": 878.6576976126888,
+        "question": "Please describe the action of the tribesmen starting to throw weapons into the middle of the river.",
+        "answer": "A man picks up a huge stone from the ground and throws it into the river with all his strength, hitting a wooden raft and revealing a large hole. The people on the shore let out a victorious roar.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "A man picks up a huge stone from the ground",
+            "throws it into the river with all his strength",
+            "hitting a wooden raft and revealing a large hole",
+            "The people on the shore let out a victorious roar"
+        ]
+    },
+    {
+        "video": "test_subSummary_18.mp4",
+        "duration": 712.3590956515902,
+        "question": "Please describe the interaction between the feather-wearing man and the local tribesmen after making salt in the tribe.",
+        "answer": "The feather-wearing man watches the tribesmen make salt in the tribe, he grabs a handful of salt and puts it in his mouth to taste. A local tribesman walks up to the man, picks up a bucket and scoops a full bucket of salt. He glances at the man, then bends down to take away the items the man has put down.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The feather-wearing man watches the tribesmen make salt",
+            "he grabs a handful of salt and puts it in his mouth to taste",
+            "A local tribesman walks up to the man, picks up a bucket and scoops a full bucket of salt",
+            "He glances at the man, then bends down to take away the items the man has put down"
+        ]
+    },
+    {
+        "video": "test_subSummary_17.mp4",
+        "duration": 992.8313384413348,
+        "question": "Please describe the action of the woman on the shore after the whirlpool in the water rolls the tribesman into the river bottom.",
+        "answer": "The woman quickly kneels and prays. When she lifts her head, the turbulent water surface is empty except for a few inflatable skins. She slowly stands up, constantly looking towards the opposite bank, suddenly she smiles.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The woman quickly kneels and prays",
+            "When she lifts her head, the turbulent water surface is empty except for a few inflatable skins",
+            "She slowly stands up, constantly looking towards the opposite bank",
+            "suddenly she smiles"
+        ]
+    },
+    {
+        "video": "test_subSummary_16.mp4",
+        "duration": 2852.310441311168,
+        "question": "Please describe the woman's action of peeling off the wrapped soil to display the roasted meat to the tribal members.",
+        "answer": "The woman uses a stone to crack open the soil wrapping, revealing the still-smoking roasted fat meat. The woman slowly sits down, seemingly introducing this fat meat to everyone.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The woman uses a stone to crack open the soil wrapping",
+            "revealing the still-smoking roasted fat meat",
+            "The woman slowly sits down",
+            "seemingly introducing this fat meat to everyone"
+        ]
+    },
+    {
+        "video": "test_subSummary_15.mp4",
+        "duration": 756.820272699117,
+        "question": "Please describe the behavior of the woman when the long-haired man is feeding the pig in the fence.",
+        "answer": "While the man is feeding the pig, the woman kneels on the ground. She is teary-eyed and eventually stands up, clenches her fists and runs away.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "the woman kneels on the ground",
+            "She is teary-eyed",
+            "eventually stands up",
+            "clenches her fists",
+            "runs away"
+        ]
+    },
+    {
+        "video": "test_subSummary_14.mp4",
+        "duration": 1068.8644380523415,
+        "question": "Please describe the actions of the man in the suit while avoiding the thugs in the bathroom.",
+        "answer": "He tried to escape through the window but couldn't open it, so in a panic, he pushed open the door of one of the stalls.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "He tried to escape through the window",
+            "couldn't open the window",
+            "pushed open the door of one of the stalls"
+        ]
+    },
+    {
+        "video": "test_subSummary_13.mp4",
+        "duration": 857.9999192452542,
+        "question": "Please describe the details of how the girl in the white dress noticed the man in the suit as he passed by the wonton shop in the alley.",
+        "answer": "A girl in a white dress was sitting on the windowsill on the second floor, with one leg hanging outside the window, and her gaze followed the man in the suit.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The girl was sitting on the windowsill on the second floor",
+            "One of her legs was hanging outside the window",
+            "Her gaze followed the man in the suit"
+        ]
+    },
+    {
+        "video": "test_subSummary_12.mp4",
+        "duration": 814.8660827772865,
+        "question": "Please describe what the shirtless man did while hiding behind the banana tree potted plant.",
+        "answer": "He observed his surroundings while stealthily bending and moving forward on a balcony filled with hanging clothes.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "He observed his surroundings",
+            "stealthily bending and moving forward",
+            "on a balcony filled with hanging clothes"
+        ]
+    },
+    {
+        "video": "test_subSummary_11.mp4",
+        "duration": 907.2675215450025,
+        "question": "Please describe the reactions of the man and the woman after the young man flips the dining table following an argument with the woman in the restaurant.",
+        "answer": "The woman suddenly disappears, and the man stands silently in place.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The woman suddenly disappears",
+            "the man stands silently in place"
+        ]
+    },
+    {
+        "video": "test_subSummary_10.mp4",
+        "duration": 903.1694298539031,
+        "question": "Please describe the actions of the man with slicked-back hair after the woman turns into a kitten.",
+        "answer": "The man with slicked-back hair crouches down to pet the kitten and talks to the woman who has turned into a cat.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man crouches down to pet the kitten",
+            "He talks to the woman who has turned into a cat"
+        ]
+    },
+    {
+        "video": "test_subSummary_0.mp4",
+        "duration": 1598.4386580383978,
+        "question": "Please describe the detailed process of the man in the white hat ordering his subordinates to perform the alcohol punishment on the man sitting in the chair.",
+        "answer": "The man in the white hat signaled, and one of his subordinates immediately brought a cloth and covered the face of the man sitting in the chair. Another subordinate then poured alcohol over his mouth and nose. After the cloth was removed, the man sitting in the chair continuously vomited the alcohol.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man in the white hat signaled",
+            "one of his subordinates immediately brought a cloth and covered the face of the man sitting in the chair",
+            "Another subordinate then poured alcohol over his mouth and nose",
+            "After the cloth was removed, the man sitting in the chair continuously vomited the alcohol"
+        ]
+    },
+    {
+        "video": "test_subSummary_6.mp4",
+        "duration": 851.8463439959843,
+        "question": "Please describe how the elderly woman with white hair feeds the cat at the old house's entrance.",
+        "answer": "The elderly woman with white hair supports herself on the door frame, steps out with one foot, breaks the food in her hand, and throws it on the ground. The cat immediately runs over to eat it, and the woman smiles.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The elderly woman supports herself on the door frame",
+            "Steps out with one foot",
+            "Breaks the food in her hand",
+            "Throws it on the ground",
+            "The cat immediately runs over to eat it",
+            "The woman smiles"
+        ]
+    },
+    {
+        "video": "test_subSummary_1.mp4",
+        "duration": 899.0643406245813,
+        "question": "Please describe the details when the man with glasses takes out a flour-like substance and hands it to the young man in the dimly lit room.",
+        "answer": "In the dimly lit room, the man with glasses, Akai, took out several packets of a flour-like substance from the cabinet and handed the list in his hand to the young man opposite him.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "Akai is the name of the man with glasses",
+            "The flour-like substance is in several packets",
+            "The substance is taken out from a cabinet",
+            "Akai hands a list to the young man"
+        ]
+    },
+    {
+        "video": "test_subSummary_45.mp4",
+        "duration": 687.4843962008814,
+        "question": "Please describe the actions of the two students in school uniforms inside the taxi.",
+        "answer": "The two students are anxiously looking out the window. The girl without glasses turns to speak to the girl with glasses. The girl with glasses glances at her, adjusts her glasses, and continues looking out the window.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The two students are anxiously looking out the window",
+            "The girl without glasses turns to speak to the girl with glasses",
+            "The girl with glasses glances at her, adjusts her glasses, and continues looking out the window"
+        ]
+    },
+    {
+        "video": "test_subSummary_44.mp4",
+        "duration": 880.608132911479,
+        "question": "Please describe the interaction between the boy and the girl with backpacks in the hotel corridor.",
+        "answer": "The boy is holding the girl's hand as they walk towards their room. A couple approaches them, and the girl turns her head away awkwardly. The girl starts walking faster, and the boy quickens his pace to keep up. They walk side by side, and then the boy stops, turns around, and speaks softly.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The boy is holding the girl's hand",
+            "They walk towards their room",
+            "A couple approaches them",
+            "The girl turns her head away awkwardly",
+            "The girl starts walking faster",
+            "The boy quickens his pace to keep up",
+            "They walk side by side",
+            "The boy stops, turns around, and speaks softly"
+        ]
+    },
+    {
+        "video": "test_subSummary_43.mp4",
+        "duration": 820.7607204722041,
+        "question": "Please describe the interaction between the man and the woman on the steps after the man gets drunk.",
+        "answer": "The man sits down on the steps and looks up at the woman, signaling her to sit beside him. The woman sits down, holds the hem of her dress, and avoids looking at the man. The man keeps staring at her. When the woman looks up and meets his gaze, the man turns his head. The woman shyly smiles and lowers her head, while the man rubs his hands together, wanting to speak but hesitating.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man sits down on the steps and looks up at the woman",
+            "The woman sits down, holds the hem of her dress, and avoids looking at the man",
+            "The man keeps staring at her",
+            "When the woman looks up and meets his gaze, the man turns his head",
+            "The woman shyly smiles and lowers her head",
+            "The man rubs his hands together, wanting to speak but hesitating"
+        ]
+    },
+    {
+        "video": "test_subSummary_42.mp4",
+        "duration": 5289.4,
+        "question": "Please describe the interaction between the man and the woman wearing yellow helmets during the water rafting.",
+        "answer": "The woman with the yellow helmet is sitting in the boat, gripping the handle tightly. The man with the yellow helmet is sitting opposite her, paddling. When they reach a narrow section, the water suddenly becomes turbulent, and the boat rushes down the stream. Both fall into the water, and when the water calms down, the man helps the woman to the shore.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The woman with the yellow helmet is sitting in the boat, gripping the handle tightly",
+            "The man with the yellow helmet is sitting opposite her, paddling",
+            "When they reach a narrow section, the water suddenly becomes turbulent, and the boat rushes down the stream",
+            "Both fall into the water",
+            "When the water calms down, the man helps the woman to the shore"
+        ]
+    },
+    {
+        "video": "test_subSummary_41.mp4",
+        "duration": 904.7262776833263,
+        "question": "Please describe the actions of the woman in the blue sweater on the train.",
+        "answer": "The woman in the blue sweater is standing in the corridor, fanning away the smoke with her hand. Feeling sleepy, she squats in the corner and rests her head on her hand.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The woman is standing in the corridor",
+            "She is fanning away the smoke with her hand",
+            "Feeling sleepy, she squats in the corner",
+            "She rests her head on her hand"
+        ]
+    },
+    {
+        "video": "test_subSummary_40.mp4",
+        "duration": 902.2354210120216,
+        "question": "Please describe what the man in the hat did in the basement after lighting a coat on fire.",
+        "answer": "The man in the hat stood up, stomped out the flames with his foot, and then stepped over the coat, observing the smoke.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man in the hat stood up",
+            "stomped out the flames with his foot",
+            "stepped over the coat",
+            "observing the smoke"
+        ]
+    },
+    {
+        "video": "test_subSummary_7.mp4",
+        "duration": 1033.5341774816216,
+        "question": "Please describe the reaction and actions of the elderly woman inside the house when she hears the young man and woman outside by the sink dropping a knife.",
+        "answer": "The elderly woman inside the house places her hands on her legs, looks out with concern, and then lowers her head.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The elderly woman places her hands on her legs",
+            "She looks out with concern",
+            "She then lowers her head"
+        ]
+    },
+    {
+        "video": "test_subSummary_2.mp4",
+        "duration": 811.4234076735138,
+        "question": "Please describe what the man smoking in the car did when he noticed a police car approaching and encountered a temporary roadblock ahead.",
+        "answer": "The man smoking in the car reluctantly drove forward. Then, he got out of the car to undergo inspection.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man reluctantly drove forward",
+            "He got out of the car",
+            "He underwent inspection"
+        ]
+    },
+    {
+        "video": "test_subSummary_8.mp4",
+        "duration": 1583.7811687671533,
+        "question": "Please describe the actions of the elderly woman in floral clothing on the kang as she asks the photographer to take a picture.",
+        "answer": "The elderly woman searches through a box, watches the photographer take a picture of her black-and-white photo, bends over to look at the photo through the camera, and talks to the photographer.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The elderly woman searches through a box",
+            "watches the photographer take a picture of her black-and-white photo",
+            "bends over to look at the photo through the camera",
+            "talks to the photographer"
+        ]
+    },
+    {
+        "video": "test_subSummary_3.mp4",
+        "duration": 1001.9377901961351,
+        "question": "Please describe what the man did when he took advantage of the chaos during the police inspection on the road to break through the roadblock and escape.",
+        "answer": "The man took advantage of the chaos, pushed open the car door, bent down to pick up a small bag, accelerated to break through the roadblock, and immediately rushed forward.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man pushed open the car door",
+            "He bent down to pick up a small bag",
+            "He accelerated to break through the roadblock",
+            "He immediately rushed forward"
+        ]
+    },
+    {
+        "video": "test_subSummary_39.mp4",
+        "duration": 864.8437952936179,
+        "question": "Please describe what happened to the bearded man before he was hit and stopped by a trio and hung from the roof beam.",
+        "answer": "The bearded man was knocked unconscious when another car suddenly hit his while he was driving. The three men then tied up the bearded man and hung him upside down from the roof beam.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The bearded man was knocked unconscious when another car suddenly hit his while he was driving",
+            "The three men then tied up the bearded man and hung him upside down from the roof beam"
+        ]
+    },
+    {
+        "video": "test_subSummary_38.mp4",
+        "duration": 2929.3762538846904,
+        "question": "Please describe the actions of the man in a white hat after the fat man in a black hat next to the railroad tracks strangled a dying man.",
+        "answer": "The man in the white hat staggered in front of everyone, pointed at the dead man and said something, and then had a conflict with the others.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man in the white hat staggered in front of everyone",
+            "pointed at the dead man and said something",
+            "had a conflict with the others"
+        ]
+    },
+    {
+        "video": "test_subSummary_37.mp4",
+        "duration": 1049.1421091685675,
+        "question": "Please describe what happened in the hunting field after the man in a hat fired a shot into the sky.",
+        "answer": "A man with a scarf around his neck fell to the ground with a leg injury, and the fat man next to him roared at the crowd who had fired the shot.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "A man with a scarf around his neck fell to the ground with a leg injury",
+            "the fat man next to him roared at the crowd who had fired the shot"
+        ]
+    },
+    {
+        "video": "test_subSummary_36.mp4",
+        "duration": 1028.243861755502,
+        "question": "Please describe what the woman with the sword in the hall did when the woman in blue observed the hall through the door crack.",
+        "answer": "The woman with the sword in the hall stood up, picked up the sword beside her, drew it out, and then sheathed it again.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The woman with the sword stood up",
+            "She picked up the sword beside her",
+            "She drew out the sword",
+            "She then sheathed the sword again"
+        ]
+    },
+    {
+        "video": "test_subSummary_35.mp4",
+        "duration": 879.8545708125649,
+        "question": "Please describe the interaction between the man in black and the soldier at the warehouse gate when he angrily walked up.",
+        "answer": "The man in black was at the warehouse gate. After verifying his identity, the soldier respectfully returned his token with both hands.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "After verifying his identity, the soldier respectfully returned his token with both hands."
+        ]
+    },
+    {
+        "video": "test_subSummary_34.mp4",
+        "duration": 847.2159520527808,
+        "question": "Please describe what the man in white did after picking up the book and walking to the fire pit in the hall.",
+        "answer": "The man in white threw the book into the fire pit.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man in white threw the book into the fire pit."
+        ]
+    },
+    {
+        "video": "test_subSummary_33.mp4",
+        "duration": 1042.0637613424653,
+        "question": "Please describe the interaction between the woman and the man on the other side of the street after she crossed the main road in the heavy rain.",
+        "answer": "The woman and the man looked at each other across the road. The man stared at the woman and threw a rolled-up book. The woman picked up the book, wiped off the rainwater, and examined it carefully. But when she looked up, the man was already gone.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man threw a rolled-up book at the woman",
+            "The woman picked up the book and wiped off the rainwater",
+            "The woman examined the book carefully",
+            "The man was already gone when the woman looked up"
+        ]
+    },
+    {
+        "video": "test_subSummary_32.mp4",
+        "duration": 1100.4346680179199,
+        "question": "Please describe what happened to the weather after the two warriors clasped their fists in the snow.",
+        "answer": "It was still snowing, but the sun began to rise on the horizon.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "It was still snowing",
+            "the sun began to rise on the horizon"
+        ]
+    },
+    {
+        "video": "test_subSummary_31.mp4",
+        "duration": 3880.679573830475,
+        "question": "Please describe the actions of the man after he and the woman in blue roll down the snow slope.",
+        "answer": "After steadying himself, the man immediately crawls towards the woman in front of him.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "After steadying himself",
+            "the man immediately crawls towards the woman in front of him"
+        ]
+    },
+    {
+        "video": "test_subSummary_30.mp4",
+        "duration": 832.431745480866,
+        "question": "Please describe the actions of the man in the red hat when he encounters a seal on the ice field and interacts with the penguins.",
+        "answer": "The man in the red hat takes out his phone to take a close-up selfie with the penguins, then joins their group, spreads his arms, kneels on the ground, and waddles forward imitating the penguins.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man takes out his phone to take a close-up selfie with the penguins",
+            "He joins their group",
+            "He spreads his arms",
+            "He kneels on the ground",
+            "He waddles forward imitating the penguins"
+        ]
+    },
+    {
+        "video": "test_subSummary_9.mp4",
+        "duration": 6530.013913707165,
+        "question": "Please describe the actions of the man in the suit after he returns to the broken house at the zoo and removes the white clothing from the wolf specimen.",
+        "answer": "After examining it closely, the man in the suit sits on the bed, gently strokes the clothing in his hand, lies down on his side, and hugs it tightly.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man examines the clothing closely",
+            "He sits on the bed",
+            "He gently strokes the clothing in his hand",
+            "He lies down on his side",
+            "He hugs the clothing tightly"
+        ]
+    },
+    {
+        "video": "test_subSummary_4.mp4",
+        "duration": 618.9166577825795,
+        "question": "Please describe what the people in the other cars did before the car in the forest couldn't take it anymore and exploded.",
+        "answer": "The people in the other cars quickly got out and pulled out the person trapped in the burning car.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The people in the other cars quickly got out",
+            "pulled out the person trapped in the burning car"
+        ]
+    },
+    {
+        "video": "test_subSummary_5.mp4",
+        "duration": 1028.272476620988,
+        "question": "Please describe the actions of the elderly woman with white hair sitting on the chair as she watches the young man chopping meat.",
+        "answer": "The elderly woman with white hair sitting on the chair has one arm resting on the armrest, her fingers clenched into a fist near her cheek, and she is slightly turned towards the young man.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The elderly woman has one arm resting on the armrest",
+            "Her fingers are clenched into a fist near her cheek",
+            "She is slightly turned towards the young man"
+        ]
+    },
+    {
+        "video": "test_subSummary_29.mp4",
+        "duration": 4789.610594738877,
+        "question": "Please describe what the man in yellow does while the woman in blue writes a message on the poster by the bed.",
+        "answer": "The man in yellow sits on a stool watching the woman, then stands up and sits on the bed, moving closer to her.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man in yellow sits on a stool watching the woman",
+            "He then stands up",
+            "He sits on the bed",
+            "He moves closer to her"
+        ]
+    },
+    {
+        "video": "test_subSummary_28.mp4",
+        "duration": 3871.7568307694937,
+        "question": "Please describe the reactions of the man and woman after seeing the little penguin enter the wooden house.",
+        "answer": "Upon seeing the little penguin, the man and woman burst into laughter. The penguin waddles to the center, and the man quickly jumps off the table, carefully picking up clothes and approaching the penguin.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "man and woman burst into laughter",
+            "penguin waddles to the center",
+            "man quickly jumps off the table",
+            "man carefully picks up clothes and approaches the penguin"
+        ]
+    },
+    {
+        "video": "test_subSummary_27.mp4",
+        "duration": 843.6883914242521,
+        "question": "Please describe the actions of the long-haired woman after she cuts her hair and takes a quick shower.",
+        "answer": "After washing her hair, she wrings out the water, sits on a bench, and wipes her calves.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "After washing her hair, she wrings out the water",
+            "sits on a bench",
+            "wipes her calves"
+        ]
+    },
+    {
+        "video": "test_subSummary_26.mp4",
+        "duration": 905.9871486683843,
+        "question": "Describe the actions of the two men when they emerged from the sewer.",
+        "answer": "The long-haired man cautiously poked his head out and, after ensuring it was safe, jumped onto the road. The young man then climbed out of the sewer, and both were met with gunfire.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The long-haired man cautiously poked his head out",
+            "after ensuring it was safe, jumped onto the road",
+            "The young man then climbed out of the sewer",
+            "both were met with gunfire"
+        ]
+    },
+    {
+        "video": "test_subSummary_25.mp4",
+        "duration": 838.7418720192142,
+        "question": "Describe in detail the scene where the long-haired man grabs the gun and fights with the prison guard in the prison.",
+        "answer": "The long-haired man immediately stood up, grabbed the guard's gun, and kicked the guard's knee forcefully. Then, another man descended from above and killed the guard.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The long-haired man immediately stood up",
+            "grabbed the guard's gun",
+            "kicked the guard's knee forcefully",
+            "another man descended from above",
+            "killed the guard"
+        ]
+    },
+    {
+        "video": "test_subSummary_24.mp4",
+        "duration": 3107.8108942008103,
+        "question": "Describe what the young man did to the middle-aged man after using a bomb on stage.",
+        "answer": "The young man pointed a handgun at the middle-aged man who had been knocked down by the explosion. He shot the middle-aged man in the leg and then quickly pulled him up and escaped.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The young man pointed a handgun at the middle-aged man",
+            "The middle-aged man had been knocked down by the explosion",
+            "He shot the middle-aged man in the leg",
+            "He quickly pulled him up",
+            "They escaped"
+        ]
+    },
+    {
+        "video": "test_subSummary_23.mp4",
+        "duration": 7051.793618631146,
+        "question": "Describe the interaction between the two men after the woman left the church in the rain.",
+        "answer": "The middle-aged man walked down from the church entrance and stood next to the young man. The young man took out a lighter and lit a cigarette. The middle-aged man did not make eye contact with Fang Jie. After taking a puff, the young man spoke to the middle-aged man.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The middle-aged man walked down from the church entrance and stood next to the young man",
+            "The young man took out a lighter and lit a cigarette",
+            "The middle-aged man did not make eye contact with Fang Jie",
+            "After taking a puff, the young man spoke to the middle-aged man"
+        ]
+    },
+    {
+        "video": "test_subSummary_22.mp4",
+        "duration": 1043.8221875225179,
+        "question": "Describe what the man in the black jacket did after pinning the man with glasses against the door when he came downstairs.",
+        "answer": "He yelled at the man with glasses, who then knocked him to the ground. He slowly got up, turned his back to the man with glasses, and said a few words.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "He yelled at the man with glasses",
+            "the man with glasses knocked him to the ground",
+            "He slowly got up",
+            "turned his back to the man with glasses",
+            "said a few words"
+        ]
+    },
+    {
+        "video": "test_subSummary_21.mp4",
+        "duration": 959.1862726368217,
+        "question": "Describe the reaction of the curly-haired woman when the man in the black trench coat enters and sees her downing a glass of wine backstage.",
+        "answer": "The woman slowly stands up, her eyes never leaving the mirror. Then she gradually turns around, shifting her gaze from the mirror to the man, and they lock eyes.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The woman slowly stands up",
+            "her eyes never leaving the mirror",
+            "she gradually turns around",
+            "shifting her gaze from the mirror to the man",
+            "they lock eyes"
+        ]
+    },
+    {
+        "video": "test_subSummary_20.mp4",
+        "duration": 708.5845684249819,
+        "question": "Please describe the man's reaction to being given food in the trap.",
+        "answer": "The man in the trap has a face full of dried mud, he looks up warily. After inspecting the items in the trap, the man starts to drink heavily.",
+        "question_type": "subsummary",
+        "scoring_points": [
+            "The man's face is full of dried mud",
+            "He looks up warily",
+            "He inspects the items in the trap",
+            "He starts to drink heavily"
+        ]
+    }
+]
