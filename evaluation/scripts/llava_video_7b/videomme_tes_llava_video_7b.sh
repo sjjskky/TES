@@ -4,4 +4,4 @@ ROOT="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/../../.." && pwd)"
 FRAMES="${1:-16}"
 if (( $# > 0 )); then shift; fi
 cd "$ROOT"
-exec "${PYTHON:-python}" evaluation/run_paper_eval.py --dataset videomme --model llava_vid --method tes --frames "$FRAMES" "$@"
+exec "${PYTHON:-python}" evaluation/run_eval.py --dataset videomme --model llava_vid --method tes --frames "$FRAMES" "$@"

@@ -1,29 +1,73 @@
-# Temporal Evidence Selection (TES)
+# Beyond Frame Ranking: Temporal Evidence Selection for Long Video Understanding
 
-TES selects frames for multiple-choice long-video benchmarks. BLIP-ITM scores frames against the question text. CGR refines a stride-3 temporal grid and uses PCHIP to reconstruct unscored positions. TER forms regions around relevance peaks, ERB allocates the frame budget by discounted marginal gain, and CFR selects the highest-scoring frame in each temporal bin and fills remaining gaps.
+Temporal Evidence Selection (TES) selects query-relevant frames across temporal regions for long-video question answering.
 
-## Inputs and environment
-
-Use Python 3.10 with NumPy, SciPy, PyTorch, LAVIS, Decord, Pillow, and tqdm for selection. Downstream evaluation uses the bundled lmms-eval adapters and the dependencies required by the chosen model. Supply the benchmark videos and a local downstream model checkpoint. The main evaluation uses LLaVA-Video-7B.
-
-| Benchmark flag | Annotation under `datasets/<dataset>/` | Default video directory under the same benchmark directory |
-|---|---|---|
-| `longvideobench` | `lvb_val.json` | `videos/` |
-| `mlvu` | `test-ground-truth/test_mcq_gt.json` | `MLVU_Test/video/` |
-| `videomme` | `videomme.json` | `data/` |
-
-## Generate frame selections and evaluate
-
-Run the commands from the repository root. Intermediate scores, selected frames and evaluation outputs default to the sibling `TES_runs/` directory.
+## Installation
 
 ```bash
-python cgr_scoring.py --dataset_name longvideobench --videos /path/to/videos --check-inputs
-python cgr_scoring.py --dataset_name longvideobench --videos /path/to/videos
-python tes_pipeline.py --dataset_name longvideobench --frame_budget 16
-python evaluation/run_paper_eval.py --dataset longvideobench --model llava_vid \
-  --method tes --frames 16 --videos /path/to/videos --model_path /path/to/LLaVA-Video-7B-Qwen2
+git clone https://github.com/shaojiajun666/TES.git
+cd TES
+conda create -n tes python=3.10 -y
+conda activate tes
+pip install -r requirements.txt
 ```
 
-Run the selector separately for each frame budget. The same three commands work for MLVU and Video-MME with their matching annotations and video directories. If you pass a custom annotation JSON with `--annotations`, use the same file for scoring and evaluation. Use `--dry_run` on the evaluator to validate sample IDs and print the command without loading the model. For a same-budget uniform baseline, pass `--method uniform` to the evaluator. Multiple-choice options are passed to the downstream answering model.
+## Datasets and Model Weights
 
-The medium-relevance schedule scores every other candidate in its refinement window. If coarse scores cannot form three distinct clusters, CGR interpolates the available coarse scores. On videos with fewer candidate frames than the requested budget, TES passes the available selected frames in temporal order.
+**Datasets**
+
+- [LongVideoBench](https://huggingface.co/datasets/longvideobench/LongVideoBench) (validation)
+- [MLVU-Test](https://huggingface.co/datasets/MLVU/MLVU_Test) (test set, multiple-choice questions)
+- [Video-MME](https://huggingface.co/datasets/lmms-eval/Video-MME) (test)
+
+**Model weights**
+
+- [BLIP-ITM Large COCO](https://huggingface.co/Salesforce/blip-itm-large-coco) (the scorer downloads the LAVIS checkpoint automatically)
+- [LLaVA-Video-7B-Qwen2](https://huggingface.co/lmms-lab/LLaVA-Video-7B-Qwen2)
+- [LLaVA-OneVision-7B](https://huggingface.co/lmms-lab/llava-onevision-qwen2-7b-ov)
+- [InternVL2.5-8B](https://huggingface.co/OpenGVLab/InternVL2_5-8B)
+- [Qwen2.5-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct)
+
+**Directory layout**
+
+Extract the videos into the folders below and place each downstream checkpoint in its corresponding folder.
+
+```text
+TES/
+├── datasets/
+│   ├── longvideobench/
+│   │   ├── lvb_val.json
+│   │   └── videos/
+│   ├── mlvu/
+│   │   ├── MLVU_Test/
+│   │   │   └── video/
+│   │   └── test-ground-truth/
+│   │       └── test_mcq_gt.json
+│   └── videomme/
+│       ├── data/
+│       └── videomme.json
+└── downstream_models/
+    ├── LLaVA-Video-7B-Qwen2/
+    ├── LLaVA-OneVision-7B/
+    ├── InternVL2_5_8B/
+    └── Qwen2.5-VL-7B-Instruct/
+```
+
+## Usage
+
+Run the following commands from the repository root to evaluate LongVideoBench with 16 frames.
+
+```bash
+# Score candidate frames
+python cgr_scoring.py --dataset_name longvideobench
+
+# Select 16 frames per question
+python tes_pipeline.py --dataset_name longvideobench --frame_budget 16
+
+# Evaluate with LLaVA-Video-7B
+bash evaluation/scripts/llava_video_7b/longvideobench_tes_llava_video_7b.sh 16
+```
+
+To switch datasets, change `--dataset_name` in the first two commands and use the matching TES evaluation script. Pass the same frame budget to the selector and the evaluation script.
+
+By default, frame scores go to `../TES_runs/scores/`, selected frame indices to `../TES_runs/selections/`, and evaluation results to `../TES_runs/evaluation/`.
