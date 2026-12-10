@@ -12,6 +12,13 @@ conda activate tes
 pip install -r requirements.txt
 ```
 
+If you use Qwen2.5-VL as the downstream evaluation model, run the following after installing the requirements. `qwen-vl-utils` handles visual inputs, and FlashAttention is enabled by default in the Qwen evaluation script.
+
+```bash
+pip install qwen-vl-utils
+pip install flash-attn --no-build-isolation
+```
+
 ## Datasets and Model Weights
 
 **Datasets**
