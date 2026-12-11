@@ -78,3 +78,14 @@ bash evaluation/scripts/llava_video_7b/longvideobench_tes_llava_video_7b.sh 16
 To switch datasets, change `--dataset_name` in the first two commands and use the matching TES evaluation script. Pass the same frame budget to the selector and the evaluation script.
 
 By default, frame scores go to `../TES_runs/scores/`, selected frame indices to `../TES_runs/selections/`, and evaluation results to `../TES_runs/evaluation/`.
+
+## License
+
+Original TES code and documentation are released under the [MIT License](LICENSE),
+which permits free research and commercial use, modification, and redistribution
+provided that the copyright and license notice is retained.
+
+Bundled third-party code retains its respective upstream licenses, including
+code in `lavis/`, `llava/`, and `lmms_eval/`. See
+[Third-party notices](THIRD_PARTY_NOTICES.md) for details. Datasets and model
+weights remain subject to their own licenses and terms.
