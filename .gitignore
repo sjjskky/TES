@@ -22,4 +22,11 @@ __pycache__/
 /TES_runs/
 /outscores*/
 /selected_frames*/
+!/selected_frames_tes/
+/selected_frames_tes/**
+!/selected_frames_tes/**/
+!/selected_frames_tes/longvideobench/blip/longvideobench__8.json
+!/selected_frames_tes/longvideobench/blip/longvideobench__16.json
+!/selected_frames_tes/longvideobench/blip/longvideobench__32.json
+!/selected_frames_tes/longvideobench/blip/longvideobench__64.json
 /datasets/**/include_frame_idx.json
