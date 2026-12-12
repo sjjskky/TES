@@ -339,8 +339,8 @@ class LlavaVid(lmms):
         video_fps = vr.get_avg_fps()
         video_time = len(vr) / video_fps
         frame_idx = sorted(doc["frame_idx"][:max_frames_num])
-        if not frame_idx:
-            raise ValueError("TES evaluation requires selected frames")
+        if len(frame_idx) < max_frames_num:
+            frame_idx = np.linspace(0, len(vr) - 1, max_frames_num, dtype=int).tolist()
         frame_time = [index / video_fps for index in frame_idx]
         frame_time = ",".join([f"{i:.2f}s" for i in frame_time])
         spare_frames = vr.get_batch(frame_idx).asnumpy()

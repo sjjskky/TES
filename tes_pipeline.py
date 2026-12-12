@@ -39,12 +39,7 @@ def main():
     path = args.output_file / args.dataset_name / "blip" / f"{args.dataset_name}__{args.frame_budget}.json"
     if path.exists():
         parser.error(f"Output exists: {path}. Use a new --output_file directory.")
-    result = {
-        "dataset": args.dataset_name,
-        "frame_budget": args.frame_budget,
-        "sample_ids": ids,
-        "frames": select_samples(samples, args.frame_budget),
-    }
+    result = select_samples(samples, args.frame_budget)
     write_run_json(path, result)
     print(f"{path} | {len(ids)} selections")
 

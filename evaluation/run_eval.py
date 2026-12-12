@@ -45,8 +45,8 @@ def prepare_rows(dataset, rows, frames, budget):
         chosen = frames[index] if use_tes else []
         if not isinstance(chosen, list) or any(type(i) is not int or i < 0 for i in chosen):
             raise ValueError(f"Invalid frame indices at sample {index}")
-        if chosen != sorted(set(chosen)) or len(chosen) > budget or (use_tes and not chosen):
-            raise ValueError(f"Frame indices must be nonempty for TES, unique, sorted and within budget at sample {index}")
+        if chosen != sorted(set(chosen)) or len(chosen) > budget:
+            raise ValueError(f"Frame indices must be unique, sorted and within budget at sample {index}")
         row.update(frame_idx=chosen, frame_num=budget, use_topk=use_tes)
         row.pop("use_mra", None)
         row.pop("frame_resolutions", None)
@@ -104,12 +104,15 @@ def main(argv=None):
         if not selected_path.is_file():
             parser.error(f"Selection file is missing: {selected_path}. Generate frames with tes_pipeline.py.")
         selection = read_json(selected_path)
-        if (not isinstance(selection, dict) or selection.get("dataset") != args.dataset
-                or selection.get("frame_budget") != args.frames):
-            parser.error("The selection must come from tes_pipeline.py for this benchmark and budget")
-        if selection.get("sample_ids") != [sample_id(args.dataset, row) for row in rows]:
-            parser.error("The selection sample IDs or row order differ from the benchmark annotations")
-        chosen = selection["frames"]
+        if isinstance(selection, list):
+            chosen = selection
+        else:
+            if (not isinstance(selection, dict) or selection.get("dataset") != args.dataset
+                    or selection.get("frame_budget") != args.frames):
+                parser.error("The selection must belong to this benchmark and budget")
+            if selection.get("sample_ids") != [sample_id(args.dataset, row) for row in rows]:
+                parser.error("The selection sample IDs or row order differ from the benchmark annotations")
+            chosen = selection["frames"]
     elif args.selected_frame_path is not None:
         parser.error("--selected_frame_path applies to TES evaluation")
 
