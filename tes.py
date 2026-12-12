@@ -1,4 +1,4 @@
-"""Frame scoring and temporal evidence selection for the TES paper."""
+"""Temporal evidence selection."""
 
 import numpy as np
 from scipy.interpolate import PchipInterpolator

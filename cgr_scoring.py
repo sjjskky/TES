@@ -1,4 +1,4 @@
-"""Score benchmark candidate frames with the paper's question-only BLIP-ITM CGR."""
+"""BLIP-ITM coarse-to-fine frame scoring."""
 import argparse
 import json
 import math

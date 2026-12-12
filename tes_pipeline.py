@@ -1,4 +1,4 @@
-"""Apply paper TES region modeling, budgeting and frame realization to CGR scores."""
+"""Select temporal evidence frames from relevance scores."""
 import argparse
 import json
 from pathlib import Path
