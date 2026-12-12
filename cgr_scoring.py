@@ -61,10 +61,9 @@ def candidate_indices(reader):
     fps = float(reader.get_avg_fps())
     if not len(reader) or not math.isfinite(fps) or fps <= 0:
         raise ValueError("Expected a readable video with a positive frame rate")
-    return sorted({
-        min(round(second * fps), len(reader) - 1)
-        for second in range(math.ceil(len(reader) / fps))
-    })
+    step = max(1, int(fps))
+    frame_count = int(len(reader) / step)
+    return [index * step for index in range(frame_count)]
 
 
 class BlipITM:
